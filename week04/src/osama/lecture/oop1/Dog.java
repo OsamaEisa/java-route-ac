@@ -16,4 +16,10 @@ public class Dog extends Animal {
   public void setPower(String power) {
     this.power = power;
   }
+
+  @Override
+  public void printData() {
+    super.printData();
+    System.out.println("The power is " + power);
+  }
 }

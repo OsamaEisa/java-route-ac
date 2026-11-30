@@ -16,4 +16,10 @@ public class Cat extends Animal {
   public void setSpeed(int speed) {
     this.speed = speed;
   }
+
+  @Override
+  public void printData () {
+    super.printData();
+    System.out.println("The speed is " + speed);
+  }
 }

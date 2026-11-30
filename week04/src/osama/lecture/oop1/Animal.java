@@ -35,6 +35,10 @@ public class Animal {
     return "The " + name + " is " + color;
   }
 
+  public void printData() {
+    System.out.println("The " + name + "is " + color);
+  }
+
   public void setName(String name) {
     this.name = name;
   }
