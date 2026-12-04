@@ -38,12 +38,12 @@ public class Main {
 
         userInput = readNumber("Choose an option: ");
         switch (userInput) {
-            case 1 -> displayAll(students);
-            case 2 -> searchById(students);
-            case 3 -> updateGrades(students);
-            case 4 -> showHighestAverage(students);
-            case 5 -> displayPassed(students);
-            case 6 -> showPassFailTotals(students);
+            case 1 -> displayAll();
+            case 2 -> searchById();
+            case 3 -> updateGrades();
+            case 4 -> showHighestAverage();
+            case 5 -> displayPassed();
+            case 6 -> showPassFailTotals();
             case 0 -> System.out.println("Exit...");
             default -> System.out.println("Invalid option. Please try again...");
         }
@@ -52,14 +52,14 @@ public class Main {
   } // end of main
 
 
-    private static void displayAll(Student[] students) {
+    private static void displayAll() {
       System.out.println("Registered students: " + Student.getStudentCount());
       for (Student student : students) {
         student.displayInfo();
       }
   }
 
-    private static void searchById(Student[] students) {
+    private static void searchById() {
       int id = readNumber("Enter an Id to search: ");
       int index = findIndexById(id, students.length);
       if (index == -1) {
@@ -69,7 +69,7 @@ public class Main {
       }
     }
 
-    private static void updateGrades(Student[] students) {
+    private static void updateGrades() {
       int id = readNumber("Enter an Id to update: ");
       int index = findIndexById(id, students.length);
       if (index == -1) {
@@ -84,7 +84,7 @@ public class Main {
       students[index].displayInfo();
     }
 
-    private static void showHighestAverage(Student[] students) {
+    private static void showHighestAverage() {
         Student best = students[0];
         for (int i = 1; i < students.length; i++) {
             if (students[i].getAverage() > best.getAverage()) {
@@ -95,7 +95,7 @@ public class Main {
         best.displayInfo();
     }
 
-    private static void displayPassed(Student[] students) {
+    private static void displayPassed() {
         boolean anyPassed = false;
       for (Student student : students) {
         if (student.getAverage() >= 60) {
@@ -108,7 +108,7 @@ public class Main {
         }
     }
 
-    private static void showPassFailTotals(Student[] students) {
+    private static void showPassFailTotals() {
       int passed = 0;
       int failed = 0;
       for (int i = 0; i < students.length; i++) {
