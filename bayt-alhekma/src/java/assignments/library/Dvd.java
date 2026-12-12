@@ -9,7 +9,9 @@ public class Dvd extends LibraryItem {
     this.durationMinutes = durationMinutes;
   }
 
-  public int getDurationMinutes() { return durationMinutes; }
+  public int getDurationMinutes() {
+    return durationMinutes;
+  }
 
   @Override
   public String getValidationError() {

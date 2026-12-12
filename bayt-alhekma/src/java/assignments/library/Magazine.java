@@ -9,7 +9,9 @@ public class Magazine extends LibraryItem {
     this.issueNumber = issueNumber;
   }
 
-  public int getIssueNumber() { return issueNumber; }
+  public int getIssueNumber() {
+    return issueNumber;
+  }
 
   @Override
   public String getValidationError() {

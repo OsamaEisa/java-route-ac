@@ -16,11 +16,21 @@ public class Member {
     this.heldCount = 0;
   }
 
-  public int getId() { return id; }
-  public String getName() { return name; }
-  public String getTypeName() { return typeName; }
-  public int getBorrowLimit() { return borrowLimit; }
-  public int getHeldCount() { return heldCount; }
+  public int getId() {
+    return id;
+  }
+  public String getName() {
+    return name;
+  }
+  public String getTypeName() {
+    return typeName;
+  }
+  public int getBorrowLimit() {
+    return borrowLimit;
+  }
+  public int getHeldCount() {
+    return heldCount;
+  }
 
   public boolean canBorrow() {
     return heldCount < borrowLimit;

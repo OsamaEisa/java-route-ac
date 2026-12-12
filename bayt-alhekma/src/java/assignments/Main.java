@@ -6,7 +6,6 @@ import java.util.Scanner;
 
 public class Main {
 
-
   private static final Scanner scanner = new Scanner(System.in);
   private static final Library library = new Library();
 
@@ -33,7 +32,7 @@ public class Main {
 
   private static void printMenu() {
     System.out.println();
-    System.out.println("=== Bayt Al Hekma Library ===");
+    System.out.println("----- Bayt Al-Hekma Library ------");
     System.out.println("1. Add item");
     System.out.println("2. Register member");
     System.out.println("3. Display items");
@@ -75,7 +74,7 @@ public class Main {
   }
 
   private static void registerMember() {
-    final String memberType = readLine("Member Type (1 = Student, 2 = Teacher): ");
+    final String memberType = readLine("Member Type (1 - Student, 2 - Teacher): ");
     if (!memberType.equals("1") && !memberType.equals("2")) {
       System.out.println("Unknown member Type. Nobody was registered.");
       return;
@@ -130,6 +129,8 @@ public class Main {
     }
   }
 
+  private static Integer readInt(final String inputMsg) {
+    final String input = readLine(inputMsg);
   private static Integer readInt(String prompt) {
     final String input = readLine(prompt);
     try {
@@ -140,8 +141,8 @@ public class Main {
     }
   }
 
-  private static Integer readPositiveInt(String prompt) {
-    final Integer value = readInt(prompt);
+  private static Integer readPositiveInt(final String inputMsg) {
+    final Integer value = readInt(inputMsg);
     if (value == null) return null;
     if (value <= 0) {
       System.out.println("The value must be greater than 0. Action cancelled.");
@@ -150,8 +151,8 @@ public class Main {
     return value;
   }
 
-  private static String readRequiredText(String prompt) {
-    final String text = readLine(prompt);
+  private static String readRequiredText(String inputMsg) {
+    final String text = readLine(inputMsg);
     if (text.isEmpty()) {
       System.out.println("This field can't be blank. Action cancelled.");
       return null;
@@ -159,8 +160,8 @@ public class Main {
     return text;
   }
 
-  private static String readLine(String prompt) {
-    System.out.print(prompt);
+  private static String readLine(String inputMsg) {
+    System.out.print(inputMsg);
     if (!scanner.hasNextLine()) {
       System.out.println();
       System.out.println("Input ended. Exit Bayt Al-Hekma Library.");

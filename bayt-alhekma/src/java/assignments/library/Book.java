@@ -9,8 +9,9 @@ public class Book extends LibraryItem {
     this.author = (null == author) ? "" : author.trim();
   }
 
-  public String getAuthor() { return author; }
-
+  public String getAuthor() {
+    return author;
+  }
 
   @Override
   public String getValidationError() {

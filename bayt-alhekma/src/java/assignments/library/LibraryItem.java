@@ -6,7 +6,7 @@ public abstract class LibraryItem {
   private final String title;
   private final String typeName;
   private final double dailyLateFee;
-  private int borrowerId; // 0 means available
+  private int borrowerId;
 
   protected LibraryItem(int id, String title, String typeName, double dailyLateFee) {
     this.id = id;
@@ -16,11 +16,21 @@ public abstract class LibraryItem {
     this.borrowerId = 0;
   }
 
-  public int getId() { return id; }
-  public String getTitle() { return title; }
-  public String getTypeName() { return typeName; }
-  public double getDailyLateFee() { return dailyLateFee; }
-  public int getBorrowerId() { return borrowerId; }
+  public int getId() {
+    return id;
+  }
+  public String getTitle() {
+    return title;
+  }
+  public String getTypeName() {
+    return typeName;
+  }
+  public double getDailyLateFee() {
+    return dailyLateFee;
+  }
+  public int getBorrowerId() {
+    return borrowerId;
+  }
 
   public boolean isAvailable() {
     return borrowerId == 0;
@@ -56,8 +66,8 @@ public abstract class LibraryItem {
 
   public String getSummary() {
     String status = isAvailable() ? "Available" : "Borrowed by member " + borrowerId;
-    return typeName + " | ID: " + id + " | Title: " + title
-            + " | " + getExtraDetail() + " | " + status;
+    return typeName + " * ID: " + id + " * Title: " + title
+            + " * " + getExtraDetail() + " * " + status;
   }
 
   public abstract String getExtraDetail();

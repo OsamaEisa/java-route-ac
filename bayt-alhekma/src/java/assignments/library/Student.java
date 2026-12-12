@@ -9,7 +9,9 @@ public class Student extends Member {
     this.grade = grade;
   }
 
-  public int getGrade() { return grade; }
+  public int getGrade() {
+    return grade;
+  }
 
   @Override
   public String getValidationError() {

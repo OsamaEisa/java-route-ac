@@ -9,7 +9,9 @@ public class Teacher extends Member {
     this.department = (null == department) ? "" : department.trim();
   }
 
-  public String getDepartment() { return department; }
+  public String getDepartment() {
+    return department;
+  }
 
 
   @Override
