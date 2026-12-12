@@ -43,7 +43,7 @@ public class Main {
   }
 
   private static void addItem() {
-    final String type = readLine("Item type (1 - Book, 2 - Magazine, 3 - DVD): ");
+    final String type = readLine("Item type (1 = Book, 2 = Magazine, 3 = DVD): ");
     if (!type.equals("1") && !type.equals("2") && !type.equals("3")) {
       System.out.println("Unknown item type. Nothing was added.");
       return;
@@ -131,6 +131,8 @@ public class Main {
 
   private static Integer readInt(final String inputMsg) {
     final String input = readLine(inputMsg);
+  private static Integer readInt(String prompt) {
+    final String input = readLine(prompt);
     try {
       return Integer.parseInt(input);
     } catch (NumberFormatException e) {

@@ -13,7 +13,6 @@ public class Book extends LibraryItem {
     return author;
   }
 
-
   @Override
   public String getValidationError() {
     final String error = super.getValidationError();
